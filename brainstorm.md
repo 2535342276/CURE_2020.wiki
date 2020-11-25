@@ -1,4 +1,5 @@
 September 14. 2020
+
 From a starting ”How can we...” question, ask a series of related and more precise ”How can we...” questions in a mind map
 When a possible solution arises for one of the questions, add it as a “could we..” question in the mind map
 
